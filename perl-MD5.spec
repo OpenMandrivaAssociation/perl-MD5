@@ -3,10 +3,10 @@
 Summary:	The Perl interface to the RSA Message Digest Algorithm
 Name:		perl-%{module}
 Version:	2.03
-Release:	22
+Release:	23
 License:	GPLv2 or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/author/GAAS/%{module}-%{version}/
+Url:		https://metacpan.org/dist/MD5
 Source0:	ftp://ftp.perl.org//pub/CPAN/modules/by-module/%{module}/%{module}-%{version}.tar.bz2
 Buildarch:	noarch
 BuildRequires:	make
